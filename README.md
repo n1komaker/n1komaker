@@ -18,16 +18,6 @@ Focused on **Java Backend & Distributed Systems**, **Database Performance Engine
 
 ---
 
-## Selected Public Repositories
-
-| Repository | Stack | Summary |
-| :--- | :--- | :--- |
-| **[OMS](https://github.com/n1komaker/OMS)** | Java 17 · Spring Boot 3 · MyBatis-Plus · Vue 3 · SQL Server | TPC-H (OLAP) & TPC-C (OLTP) e-commerce benchmark and management platform. Includes columnstore indexing, physical partitioning, isolation-level verification, and automated test suites (**1,500+ tpmC**, **12ms** New-Order latency, **85%+** test coverage). |
-| **[haobangshou](https://github.com/n1komaker/haobangshou)** | Java 17 · Spring Boot 3 · MyBatis-Plus · Vue 3 · MySQL · ECharts | Full-stack urban mutual-aid platform implementing demand publishing, matching, dual-confirmation fulfillment, reputation scoring, JWT/BCrypt auth, RBAC administration, and monthly analytics. |
-| **[DSLbot](https://github.com/n1komaker/DSLbot)** | Python · Lark · GLM-4 · Flask · SQLite · Pytest | Declarative dialogue state-machine DSL engine parsed via LALR grammar, supporting embedded SQL execution, LLM-based zero-shot intent routing, hot-swappable scripts, and mock-driven automated tests. |
-| **[point_transformer](https://github.com/n1komaker/point_transformer)** | Python · PyTorch | Point Transformer engineering pipeline on ModelNet40 with staged training, class-balanced sampling, FPS-first multi-view voting, and lightweight MLP expert fusion (**OA 92.34% / mAcc 90.18%**). |
-
----
 
 ## Recent System Engineering Work
 
